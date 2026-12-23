@@ -1,0 +1,8 @@
+beautifulsoup4
+feedparser
+flask
+gunicorn
+psycopg[binary]
+python-dotenv
+requests
+tzdata
